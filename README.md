@@ -99,26 +99,6 @@ flutter test test/geo_test.dart
 
 ![Fase 1 en verde](capturas/fases/fase_01_verde.png)
 
-### Ronda 2. ¿Hacia dónde queda? Rumbo y ángulos
-
-**Código:** `lib/dominio/geo.dart`
-
-**Pruebas:** `test/geo_test.dart`
-
-```bash
-flutter test test/geo_test.dart
-```
-
-### Ronda 3. De ángulo a pantalla: el campo de visión
-
-**Código:** `lib/dominio/geo.dart`, `lib/dominio/lugar.dart`, `lib/dominio/catalogo.dart`
-
-**Pruebas:** `test/geo_test.dart`
-
-```bash
-flutter test test/geo_test.dart
-```
-
 ### Ronda 4. El motor de realidad aumentada
 
 **Código:** `lib/dominio/motor_ar.dart`
@@ -137,16 +117,6 @@ flutter test test/motor_ar_test.dart
 
 ![Fase 4 en verde](capturas/fases/fase_04_verde.png)
 
-### Ronda 5. El pasaporte turístico (gamificación)
-
-**Código:** `lib/dominio/pasaporte.dart`
-
-**Pruebas:** `test/pasaporte_test.dart`
-
-```bash
-flutter test test/pasaporte_test.dart
-```
-
 ### Ronda 6. Fuentes de datos y el ViewModel
 
 **Código:** `lib/dominio/fuentes.dart`, `lib/dominio/excepciones.dart`, `lib/presentacion/ar_viewmodel.dart`, `lib/datos/fuentes_reales.dart`, `lib/datos/fuentes_simuladas.dart`
@@ -164,18 +134,6 @@ flutter test test/ar_viewmodel_test.dart
 🟢 **Verde** (con el código de la ronda la prueba pasa)
 
 ![Fase 6 en verde](capturas/fases/fase_06_verde.png)
-
-### Ronda 7. La pantalla de realidad aumentada
-
-**Código:** `lib/presentacion/fondo_camara.dart`, `lib/presentacion/pantalla_ar.dart`, `lib/presentacion/pantalla_inicio.dart`, `lib/main.dart`
-
-Esta ronda no trae archivo de pruebas propio; se checa que todo siga en verde con `flutter test`.
-
-### Ronda 8. RA de superficie: modelo 3D en tu espacio
-
-**Código:** `lib/presentacion/pantalla_modelo3d.dart`
-
-Esta ronda no trae archivo de pruebas propio; se checa que todo siga en verde con `flutter test`.
 
 ### Suite completa en verde
 
